@@ -1,0 +1,16 @@
+{
+  "name": "ludo-royale-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ludo Royale Android app built with HTML and Capacitor",
+  "scripts": {
+    "build": "echo Static web app - no build step required"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/android": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
